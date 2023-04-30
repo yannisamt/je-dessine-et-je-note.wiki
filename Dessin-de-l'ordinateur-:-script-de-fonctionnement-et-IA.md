@@ -1,5 +1,6 @@
-Looknote est la fonction permettant a l'ordinateur de faire son dessin 👍
-*whenIReceiveLooknote()
+Looknote est la fonction permettant a l'ordinateur de faire son dessin 
+
+     *whenIReceiveLooknote()
 
 elle utilise une boucle qui crée les traits du dessin ici : 
 
